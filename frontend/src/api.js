@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8000'
+const API_URL = import.meta.env.DEV ? 'http://localhost:8000' : ''
 const TIMEOUT_MS = 15000
 
 export async function getProducts() {
